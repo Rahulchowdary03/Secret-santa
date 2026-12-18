@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>The North Pole Gazette: Special Edition</title>
+<meta name="claude:search" content="A joke tabloid newspaper page that roasts a Secret Santa recipient. The reader opens three exhibits of playful evidence, then unseals an envelope to reveal their gift and a message. Styled like a retro newspaper front page in red, green and cream.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bowlby+One&family=Newsreader:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <header class="mast">
+    <h1>The North Pole Gazette</h1>
+    <p>Special Edition: Now showing, no interval</p>
+  </header>
+
+  <h2 class="headline" id="headline"></h2>
+  <p class="dek">The irumudi hero and the director have stepped away from the set to bring you this release. Before the final cut, the evidence against the producer. Open all three exhibits.</p>
+
+  <hr class="rule">
+  <p class="status"><span>Evidence file</span><span id="count">0 of 3 reviewed</span></p>
+  <div id="exhibits"></div>
+
+  <button class="seal" id="seal" disabled>Final cut locked: review all evidence first</button>
+
+  <section class="verdict" id="verdict" aria-live="polite">
+    <p>The censor board has reviewed everything and clears your gift:</p>
+    <div class="gift" id="gift"></div>
+    <h2 id="vhead"></h2>
+    <p id="msg"></p>
+    <p class="sig" id="sig"></p>
+  </section>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
